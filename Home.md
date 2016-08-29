@@ -7,7 +7,7 @@
 4. Addition of three additional control buttons so that individual lawn light strings can be individually controlled.   The turn on and off algorithm can be individually selected for each string.
 
 ## Suggested Changes from users
-Please input what changes you would like to do.
+Please input what changes you would like to see.
 1.
 2.
 3. 
